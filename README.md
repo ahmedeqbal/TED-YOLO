@@ -1,7 +1,6 @@
 # TED-YOLO: Transmission-Emission Decomposition for Fire and Smoke Detection
 
-Reference implementation of the paper *TED-YOLO: Weakly Supervised Transmission-Emission
-Decomposition for Fire and Smoke Detection*.
+Reference implementation of the paper *TED-YOLO*.
 
 TED-YOLO treats fire and smoke not as opaque objects but as two opposite perturbations of scene
 radiance. Smoke attenuates the background in a multiplicative way, while fire adds radiance. A compact
