@@ -1,4 +1,4 @@
-# TED-YOLO: Transmission-Emission Decomposition for Fire and Smoke Detection
+# TED-YOLO
 
 Reference implementation of the paper *TED-YOLO*.
 
